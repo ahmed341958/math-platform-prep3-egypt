@@ -1,0 +1,361 @@
+{
+  "chapterId": "prep3-unit02-algebra",
+  "grade": "Prep 3",
+  "course": "Egyptian National Curriculum (Preparatory 3)",
+  "title": "Unit 2: Algebra",
+  "lessons": [
+    {
+      "code": "2-1",
+      "title": "Quadratic Function",
+      "page": "\u2014"
+    },
+    {
+      "code": "2-2",
+      "title": "Set of Real Zeros of Polynomial Functions",
+      "page": "\u2014"
+    },
+    {
+      "code": "2-3",
+      "title": "Rational Algebraic Functions",
+      "page": "\u2014"
+    },
+    {
+      "code": "2-4",
+      "title": "Common Domain and Equivalent Rational Algebraic Functions",
+      "page": "\u2014"
+    },
+    {
+      "code": "2-5",
+      "title": "Operations on Rational Algebraic Fractions (Part One: Adding and Subtracting)",
+      "page": "\u2014"
+    },
+    {
+      "code": "2-6",
+      "title": "Operations on Rational Algebraic Fractions (Part Two: Multiplying and Dividing)",
+      "page": "\u2014"
+    }
+  ],
+  "dataFile": "data/questions/prep3-egypt/unit02-algebra.json",
+  "questions": [
+    {
+      "id": "p3-u02-q01",
+      "prompt": "Find the set of real zeros of f(x) = x\u00b2 - 4.",
+      "choices": [
+        "{4, -4}",
+        "{2}",
+        "{-2}",
+        "{2, -2}"
+      ],
+      "correctIndex": 3,
+      "hint": "Set f(x) = 0 and solve for x.",
+      "solutionSteps": [
+        "x\u00b2 = 4 \u2192 x = \u00b12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u02-q02",
+      "prompt": "Find the set of real zeros of f(x) = x\u00b2 - 36.",
+      "choices": [
+        "{6}",
+        "{6, -6}",
+        "{-6}",
+        "{36, -36}"
+      ],
+      "correctIndex": 1,
+      "hint": "Set f(x) = 0 and solve for x.",
+      "solutionSteps": [
+        "x\u00b2 = 36 \u2192 x = \u00b16."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u02-q03",
+      "prompt": "Find the set of real zeros of f(x) = x\u00b2 - 64.",
+      "choices": [
+        "{8}",
+        "{-8}",
+        "{8, -8}",
+        "{64, -64}"
+      ],
+      "correctIndex": 2,
+      "hint": "Set f(x) = 0 and solve for x.",
+      "solutionSteps": [
+        "x\u00b2 = 64 \u2192 x = \u00b18."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u02-q04",
+      "prompt": "Find the set of real zeros of f(x) = x\u00b2 - 64.",
+      "choices": [
+        "{8, -8}",
+        "{64, -64}",
+        "{-8}",
+        "{8}"
+      ],
+      "correctIndex": 0,
+      "hint": "Set f(x) = 0 and solve for x.",
+      "solutionSteps": [
+        "x\u00b2 = 64 \u2192 x = \u00b18."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u02-q05",
+      "prompt": "Find the set of real zeros of f(x) = x\u00b2 - 25.",
+      "choices": [
+        "{25, -25}",
+        "{-5}",
+        "{5}",
+        "{5, -5}"
+      ],
+      "correctIndex": 3,
+      "hint": "Set f(x) = 0 and solve for x.",
+      "solutionSteps": [
+        "x\u00b2 = 25 \u2192 x = \u00b15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u02-q06",
+      "prompt": "Find the set of real zeros of f(x) = x\u00b2 - 49.",
+      "choices": [
+        "{7, -7}",
+        "{49, -49}",
+        "{-7}",
+        "{7}"
+      ],
+      "correctIndex": 0,
+      "hint": "Set f(x) = 0 and solve for x.",
+      "solutionSteps": [
+        "x\u00b2 = 49 \u2192 x = \u00b17."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u02-q07",
+      "prompt": "Find the set of real zeros of f(x) = x\u00b2 - 64.",
+      "choices": [
+        "{8}",
+        "{64, -64}",
+        "{8, -8}",
+        "{-8}"
+      ],
+      "correctIndex": 2,
+      "hint": "Set f(x) = 0 and solve for x.",
+      "solutionSteps": [
+        "x\u00b2 = 64 \u2192 x = \u00b18."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u02-q08",
+      "prompt": "What is the domain of the rational function n(x) = (x + 1) / (x - 3)?",
+      "choices": [
+        "R",
+        "R - {3}",
+        "R - {1, 3}",
+        "R - {-1}"
+      ],
+      "correctIndex": 1,
+      "hint": "Exclude values that make the denominator zero.",
+      "solutionSteps": [
+        "x - 3 = 0 \u2192 x = 3, so domain is R - {3}."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u02-q09",
+      "prompt": "What is the domain of the rational function n(x) = (x + 4) / (x - 1)?",
+      "choices": [
+        "R - {-4}",
+        "R - {1}",
+        "R",
+        "R - {4, 1}"
+      ],
+      "correctIndex": 1,
+      "hint": "Exclude values that make the denominator zero.",
+      "solutionSteps": [
+        "x - 1 = 0 \u2192 x = 1, so domain is R - {1}."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u02-q10",
+      "prompt": "What is the domain of the rational function n(x) = (x + 4) / (x - 3)?",
+      "choices": [
+        "R",
+        "R - {4, 3}",
+        "R - {-4}",
+        "R - {3}"
+      ],
+      "correctIndex": 3,
+      "hint": "Exclude values that make the denominator zero.",
+      "solutionSteps": [
+        "x - 3 = 0 \u2192 x = 3, so domain is R - {3}."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u02-q11",
+      "prompt": "What is the domain of the rational function n(x) = (x + 5) / (x - 4)?",
+      "choices": [
+        "R - {-5}",
+        "R - {4}",
+        "R",
+        "R - {5, 4}"
+      ],
+      "correctIndex": 1,
+      "hint": "Exclude values that make the denominator zero.",
+      "solutionSteps": [
+        "x - 4 = 0 \u2192 x = 4, so domain is R - {4}."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u02-q12",
+      "prompt": "What is the domain of the rational function n(x) = (x + 6) / (x - 4)?",
+      "choices": [
+        "R - {4}",
+        "R",
+        "R - {6, 4}",
+        "R - {-6}"
+      ],
+      "correctIndex": 0,
+      "hint": "Exclude values that make the denominator zero.",
+      "solutionSteps": [
+        "x - 4 = 0 \u2192 x = 4, so domain is R - {4}."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u02-q13",
+      "prompt": "What is the domain of the rational function n(x) = (x + 5) / (x - 3)?",
+      "choices": [
+        "R",
+        "R - {5, 3}",
+        "R - {-5}",
+        "R - {3}"
+      ],
+      "correctIndex": 3,
+      "hint": "Exclude values that make the denominator zero.",
+      "solutionSteps": [
+        "x - 3 = 0 \u2192 x = 3, so domain is R - {3}."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u02-q14",
+      "prompt": "What is the domain of the rational function n(x) = (x + 2) / (x - 5)?",
+      "choices": [
+        "R",
+        "R - {-2}",
+        "R - {5}",
+        "R - {2, 5}"
+      ],
+      "correctIndex": 2,
+      "hint": "Exclude values that make the denominator zero.",
+      "solutionSteps": [
+        "x - 5 = 0 \u2192 x = 5, so domain is R - {5}."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u02-q15",
+      "prompt": "Find the sum: 3/(x+1) + 1/(x+1)",
+      "choices": [
+        "3/(x+1)",
+        "4/(2x+2)",
+        "4/(x+1)",
+        "4/(x+1)\u00b2"
+      ],
+      "correctIndex": 2,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(3 + 1) / (x + 1) = 4/(x+1)."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u02-q16",
+      "prompt": "Find the sum: 5/(x+1) + 4/(x+1)",
+      "choices": [
+        "9/(2x+2)",
+        "9/(x+1)",
+        "20/(x+1)",
+        "9/(x+1)\u00b2"
+      ],
+      "correctIndex": 1,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(5 + 4) / (x + 1) = 9/(x+1)."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u02-q17",
+      "prompt": "Find the sum: 4/(x+1) + 1/(x+1)",
+      "choices": [
+        "5/(x+1)\u00b2",
+        "4/(x+1)",
+        "5/(x+1)",
+        "5/(2x+2)"
+      ],
+      "correctIndex": 2,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(4 + 1) / (x + 1) = 5/(x+1)."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u02-q18",
+      "prompt": "Find the sum: 3/(x+1) + 4/(x+1)",
+      "choices": [
+        "7/(x+1)",
+        "7/(2x+2)",
+        "7/(x+1)\u00b2",
+        "12/(x+1)"
+      ],
+      "correctIndex": 0,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(3 + 4) / (x + 1) = 7/(x+1)."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u02-q19",
+      "prompt": "Find the sum: 3/(x+1) + 4/(x+1)",
+      "choices": [
+        "7/(x+1)\u00b2",
+        "12/(x+1)",
+        "7/(x+1)",
+        "7/(2x+2)"
+      ],
+      "correctIndex": 2,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(3 + 4) / (x + 1) = 7/(x+1)."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u02-q20",
+      "prompt": "Find the sum: 4/(x+1) + 2/(x+1)",
+      "choices": [
+        "6/(x+1)",
+        "8/(x+1)",
+        "6/(2x+2)",
+        "6/(x+1)\u00b2"
+      ],
+      "correctIndex": 0,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(4 + 2) / (x + 1) = 6/(x+1)."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

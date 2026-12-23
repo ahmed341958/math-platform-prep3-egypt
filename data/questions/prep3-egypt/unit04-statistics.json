@@ -1,0 +1,341 @@
+{
+  "chapterId": "prep3-unit04-statistics",
+  "grade": "Prep 3",
+  "course": "Egyptian National Curriculum (Preparatory 3)",
+  "title": "Unit 4: Statistics",
+  "lessons": [
+    {
+      "code": "4-1",
+      "title": "Measures of Dispersion (Part One: Range and Interquartile Range)",
+      "page": "\u2014"
+    },
+    {
+      "code": "4-2",
+      "title": "Measures of Dispersion (Part Two: Standard Deviation)",
+      "page": "\u2014"
+    }
+  ],
+  "dataFile": "data/questions/prep3-egypt/unit04-statistics.json",
+  "questions": [
+    {
+      "id": "p3-u04-q01",
+      "prompt": "Find the range of the data set: 7, 7, 16, 19, 24",
+      "choices": [
+        "17",
+        "16",
+        "7",
+        "24"
+      ],
+      "correctIndex": 0,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "Range = 24 - 7 = 17."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u04-q02",
+      "prompt": "Find the range of the data set: 7, 11, 12, 18, 24",
+      "choices": [
+        "12",
+        "24",
+        "7",
+        "17"
+      ],
+      "correctIndex": 3,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "Range = 24 - 7 = 17."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u04-q03",
+      "prompt": "Find the range of the data set: 13, 13, 17, 20, 23",
+      "choices": [
+        "13",
+        "10",
+        "23",
+        "17"
+      ],
+      "correctIndex": 1,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "Range = 23 - 13 = 10."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u04-q04",
+      "prompt": "Find the range of the data set: 8, 10, 10, 15, 20",
+      "choices": [
+        "20",
+        "12",
+        "10",
+        "8"
+      ],
+      "correctIndex": 1,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "Range = 20 - 8 = 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u04-q05",
+      "prompt": "Find the range of the data set: 7, 12, 14, 21, 22",
+      "choices": [
+        "14",
+        "15",
+        "22",
+        "7"
+      ],
+      "correctIndex": 1,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "Range = 22 - 7 = 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u04-q06",
+      "prompt": "Find the range of the data set: 7, 15, 18, 23, 24",
+      "choices": [
+        "18",
+        "17",
+        "24",
+        "7"
+      ],
+      "correctIndex": 1,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "Range = 24 - 7 = 17."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u04-q07",
+      "prompt": "Find the range of the data set: 5, 12, 14, 19, 20",
+      "choices": [
+        "15",
+        "20",
+        "5",
+        "14"
+      ],
+      "correctIndex": 0,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "Range = 20 - 5 = 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "p3-u04-q08",
+      "prompt": "A data set has Q\u2081 = 10 and Q\u2083 = 20. What is the interquartile range (IQR)?",
+      "choices": [
+        "5",
+        "20",
+        "10",
+        "30"
+      ],
+      "correctIndex": 2,
+      "hint": "IQR = Q\u2083 \u2212 Q\u2081.",
+      "solutionSteps": [
+        "IQR = 20 - 10 = 10."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u04-q09",
+      "prompt": "A data set has Q\u2081 = 14 and Q\u2083 = 18. What is the interquartile range (IQR)?",
+      "choices": [
+        "18",
+        "14",
+        "32",
+        "4"
+      ],
+      "correctIndex": 3,
+      "hint": "IQR = Q\u2083 \u2212 Q\u2081.",
+      "solutionSteps": [
+        "IQR = 18 - 14 = 4."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u04-q10",
+      "prompt": "A data set has Q\u2081 = 8 and Q\u2083 = 20. What is the interquartile range (IQR)?",
+      "choices": [
+        "20",
+        "8",
+        "28",
+        "12"
+      ],
+      "correctIndex": 3,
+      "hint": "IQR = Q\u2083 \u2212 Q\u2081.",
+      "solutionSteps": [
+        "IQR = 20 - 8 = 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u04-q11",
+      "prompt": "A data set has Q\u2081 = 9 and Q\u2083 = 20. What is the interquartile range (IQR)?",
+      "choices": [
+        "11",
+        "20",
+        "29",
+        "9"
+      ],
+      "correctIndex": 0,
+      "hint": "IQR = Q\u2083 \u2212 Q\u2081.",
+      "solutionSteps": [
+        "IQR = 20 - 9 = 11."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u04-q12",
+      "prompt": "A data set has Q\u2081 = 9 and Q\u2083 = 22. What is the interquartile range (IQR)?",
+      "choices": [
+        "13",
+        "22",
+        "31",
+        "9"
+      ],
+      "correctIndex": 0,
+      "hint": "IQR = Q\u2083 \u2212 Q\u2081.",
+      "solutionSteps": [
+        "IQR = 22 - 9 = 13."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u04-q13",
+      "prompt": "A data set has Q\u2081 = 9 and Q\u2083 = 19. What is the interquartile range (IQR)?",
+      "choices": [
+        "19",
+        "10",
+        "28",
+        "9"
+      ],
+      "correctIndex": 1,
+      "hint": "IQR = Q\u2083 \u2212 Q\u2081.",
+      "solutionSteps": [
+        "IQR = 19 - 9 = 10."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u04-q14",
+      "prompt": "A data set has Q\u2081 = 14 and Q\u2083 = 26. What is the interquartile range (IQR)?",
+      "choices": [
+        "40",
+        "12",
+        "26",
+        "14"
+      ],
+      "correctIndex": 1,
+      "hint": "IQR = Q\u2083 \u2212 Q\u2081.",
+      "solutionSteps": [
+        "IQR = 26 - 14 = 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "p3-u04-q15",
+      "prompt": "Find the standard deviation \u03c3 of: 3, 5, 7",
+      "choices": [
+        "2.63",
+        "1.63",
+        "5.0",
+        "2.67"
+      ],
+      "correctIndex": 1,
+      "hint": "Compute \u03c3 = \u221a(\u03a3(x - x\u0304)\u00b2 / n).",
+      "solutionSteps": [
+        "Mean = 5.0, variance = 2.67, \u03c3 = \u221a2.67 \u2248 1.63."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u04-q16",
+      "prompt": "Find the standard deviation \u03c3 of: 2, 4, 6",
+      "choices": [
+        "2.63",
+        "2.67",
+        "1.63",
+        "4.0"
+      ],
+      "correctIndex": 2,
+      "hint": "Compute \u03c3 = \u221a(\u03a3(x - x\u0304)\u00b2 / n).",
+      "solutionSteps": [
+        "Mean = 4.0, variance = 2.67, \u03c3 = \u221a2.67 \u2248 1.63."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u04-q17",
+      "prompt": "Find the standard deviation \u03c3 of: 3, 5, 7",
+      "choices": [
+        "2.63",
+        "5.0",
+        "1.63",
+        "2.67"
+      ],
+      "correctIndex": 2,
+      "hint": "Compute \u03c3 = \u221a(\u03a3(x - x\u0304)\u00b2 / n).",
+      "solutionSteps": [
+        "Mean = 5.0, variance = 2.67, \u03c3 = \u221a2.67 \u2248 1.63."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u04-q18",
+      "prompt": "Find the standard deviation \u03c3 of: 2, 4, 6",
+      "choices": [
+        "4.0",
+        "2.67",
+        "2.63",
+        "1.63"
+      ],
+      "correctIndex": 3,
+      "hint": "Compute \u03c3 = \u221a(\u03a3(x - x\u0304)\u00b2 / n).",
+      "solutionSteps": [
+        "Mean = 4.0, variance = 2.67, \u03c3 = \u221a2.67 \u2248 1.63."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u04-q19",
+      "prompt": "Find the standard deviation \u03c3 of: 3, 5, 7",
+      "choices": [
+        "1.63",
+        "2.63",
+        "2.67",
+        "5.0"
+      ],
+      "correctIndex": 0,
+      "hint": "Compute \u03c3 = \u221a(\u03a3(x - x\u0304)\u00b2 / n).",
+      "solutionSteps": [
+        "Mean = 5.0, variance = 2.67, \u03c3 = \u221a2.67 \u2248 1.63."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "p3-u04-q20",
+      "prompt": "Find the standard deviation \u03c3 of: 2, 4, 6",
+      "choices": [
+        "2.67",
+        "2.63",
+        "1.63",
+        "4.0"
+      ],
+      "correctIndex": 2,
+      "hint": "Compute \u03c3 = \u221a(\u03a3(x - x\u0304)\u00b2 / n).",
+      "solutionSteps": [
+        "Mean = 4.0, variance = 2.67, \u03c3 = \u221a2.67 \u2248 1.63."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

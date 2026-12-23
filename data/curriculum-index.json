@@ -1,0 +1,139 @@
+{
+  "platformTitle": "Math Platform (Preparatory 3 \u2014 Egypt)",
+  "version": "2.0-prep3-egypt-full-edition",
+  "grades": [
+    {
+      "grade": "Prep 3",
+      "label": "Preparatory 3",
+      "courses": [
+        {
+          "id": "prep3-egypt-national",
+          "title": "Egyptian National Curriculum",
+          "chapters": [
+            {
+              "id": "prep3-unit01-numbers-operations",
+              "number": 1,
+              "title": "Unit 1: Numbers and Operations on Them",
+              "dataFile": "data/questions/prep3-egypt/unit01-numbers-operations.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "1-1",
+                  "title": "Powers of Powers",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "1-2",
+                  "title": "Exponential Equations",
+                  "page": "\u2014"
+                }
+              ]
+            },
+            {
+              "id": "prep3-unit02-algebra",
+              "number": 2,
+              "title": "Unit 2: Algebra",
+              "dataFile": "data/questions/prep3-egypt/unit02-algebra.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "2-1",
+                  "title": "Quadratic Function",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "2-2",
+                  "title": "Set of Real Zeros of Polynomial Functions",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "2-3",
+                  "title": "Rational Algebraic Functions",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "2-4",
+                  "title": "Common Domain and Equivalent Rational Algebraic Functions",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "2-5",
+                  "title": "Operations on Rational Algebraic Fractions (Part One: Adding and Subtracting)",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "2-6",
+                  "title": "Operations on Rational Algebraic Fractions (Part Two: Multiplying and Dividing)",
+                  "page": "\u2014"
+                }
+              ]
+            },
+            {
+              "id": "prep3-unit03-geometry",
+              "number": 3,
+              "title": "Unit 3: Geometry",
+              "dataFile": "data/questions/prep3-egypt/unit03-geometry.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "3-1",
+                  "title": "Similarity of Polygons",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "3-2",
+                  "title": "Similarity of Triangles",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "3-3",
+                  "title": "Dilation",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "3-4",
+                  "title": "Trigonometric Ratios of an Acute Angle",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "3-5",
+                  "title": "Trigonometric Ratios of Some Special Angles",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "3-6",
+                  "title": "The Relation between the Slopes of Two Parallel and Perpendicular Straight Lines",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "3-7",
+                  "title": "Equation of the Straight Line",
+                  "page": "\u2014"
+                }
+              ]
+            },
+            {
+              "id": "prep3-unit04-statistics",
+              "number": 4,
+              "title": "Unit 4: Statistics",
+              "dataFile": "data/questions/prep3-egypt/unit04-statistics.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "4-1",
+                  "title": "Measures of Dispersion (Part One: Range and Interquartile Range)",
+                  "page": "\u2014"
+                },
+                {
+                  "code": "4-2",
+                  "title": "Measures of Dispersion (Part Two: Standard Deviation)",
+                  "page": "\u2014"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
